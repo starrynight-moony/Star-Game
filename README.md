@@ -1,20 +1,19 @@
-# Star-Game
+# Little Heaven Star-Game
 """
 =============================================================================
-LITTLE HEAVEN: COSY FANTASY VILLAGE
-Complete 2D Python Game using Pygame (Compatible with pygame-ce)
-Suitable for BTEC Level 3 Computing (Unit 14: Games Development)
-=============================================================================
+LITTLE HEAVEN
+2D Python Game using Pygame (Compatible with pygame-ce)
+
 Controls:
 - Arrow Keys / WASD : Move character
-- Left Mouse Click  : Optional mouse movement mode (accessibility)
+- Left Mouse Click  : Optional mouse mode (for accessibility)
 - Escape            : Pause game / Exit Shop
-- Enter             : Start game / Advance level
+- Enter                 : Start game / Advance level
 - '1', '2', '3'     : Select specific level on Main Menu AFTER completing game
 - 'E'               : Open/Close Shop
 - 'R'               : Restart (on Game Over/Victory/Pause)
 - 'M'               : Return to Main Menu (on Pause/Game Over/Victory)
-=============================================================================
+
 """
 
 import pygame
